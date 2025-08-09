@@ -1,0 +1,6 @@
+[
+  { "id": 1, "available_slots": 12 },
+  { "id": 2, "available_slots": 6 },
+  { "id": 3, "available_slots": 2 },
+  { "id": 4, "available_slots": 9 }
+]
